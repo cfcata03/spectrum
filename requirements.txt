@@ -1,0 +1,6 @@
+# Core — needed for both live and file modes
+numpy>=1.24
+sounddevice>=0.4
+
+# Needed for playing/decoding audio files (WAV/FLAC/OGG via libsndfile)
+soundfile>=0.12
